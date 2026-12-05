@@ -1,0 +1,932 @@
+{
+ "xiaolin": {
+  "name": "小Lin说",
+  "videos": 10,
+  "minutes": 284,
+  "rhythm": {
+   "events_per_min": 27.54,
+   "cuts_per_min": 22.41,
+   "overlays_per_min": 3.01,
+   "interval_median_s": 1.53,
+   "interval_p25_s": 0.93,
+   "gaps_under_0_67s": 0.13
+  },
+  "timing": {
+   "lead_pause_ms": {
+    "p25": 60,
+    "median": 117,
+    "p75": 466,
+    "n": 972
+   },
+   "lead_speech_ms": {
+    "p25": -123,
+    "median": 37,
+    "p75": 237,
+    "n": 5523
+   },
+   "lead_ms_p25": 0,
+   "lead_ms_median": 120,
+   "lead_ms_p75": 330,
+   "anchored_share": 0.91,
+   "cuts_in_pause": 0.34,
+   "overlays_in_pause": 0.13,
+   "speech_silence_share": 0.1,
+   "anchor_position": {
+    "句首": [
+     0.11,
+     0.02
+    ],
+    "分句首": [
+     0.43,
+     0.34
+    ],
+    "句中": [
+     0.46,
+     0.64
+    ]
+   },
+   "anchor_word_class": {
+    "普通名词": [
+     0.21,
+     0.17
+    ],
+    "动词": [
+     0.14,
+     0.19
+    ],
+    "代词": [
+     0.1,
+     0.1
+    ],
+    "地名": [
+     0.1,
+     0.03
+    ],
+    "其他": [
+     0.09,
+     0.17
+    ],
+    "连词": [
+     0.08,
+     0.04
+    ],
+    "数词": [
+     0.06,
+     0.07
+    ],
+    "副词": [
+     0.06,
+     0.1
+    ],
+    "形容词": [
+     0.03,
+     0.04
+    ],
+    "人名": [
+     0.03,
+     0.01
+    ],
+    "动名词": [
+     0.02,
+     0.02
+    ],
+    "介词": [
+     0.02,
+     0.03
+    ],
+    "时间词": [
+     0.02,
+     0.01
+    ],
+    "英文 / 型号": [
+     0.02,
+     0.01
+    ],
+    "机构名": [
+     0.01,
+     0.0
+    ],
+    "其他专名": [
+     0.01,
+     0.0
+    ]
+   }
+  },
+  "holds": {
+   "overlay_hold_median_s": 3.07,
+   "overlay_hold_ge_1s": 0.91,
+   "settle_before_cut_ge_0_5s": 0.97
+  },
+  "style": {
+   "transition_share": 0.05,
+   "energy": {
+    "low": 0.87,
+    "mid": 0.1,
+    "high": 0.04
+   },
+   "impact_per_min": 0.79,
+   "layout_changes_per_min": 6.01
+  },
+  "host": {
+   "pip_during_footage": 0.24,
+   "absences_per_min": 4.09,
+   "absence_median_s": 4.27,
+   "opening_with_host": 0.8,
+   "first_cutaway_median_s": 5.08
+  },
+  "sentences": {
+   "all_edited": 0.77,
+   "main_edited": 0.84,
+   "sub_edited": 0.57
+  },
+  "assets": {
+   "shots_per_min": 18.02,
+   "shot_median_s": 1.47,
+   "runtime_share": 0.62,
+   "overlays_per_min": 3.47,
+   "make": {
+    "MK.STOCK": 0.586,
+    "MK.MOTION": 0.198,
+    "MK.NEWS_VIDEO": 0.054,
+    "MK.OFFICIAL": 0.042,
+    "MK.CHART": 0.037,
+    "MK.WEB": 0.025,
+    "MK.FILM": 0.019,
+    "MK.NEWS_PHOTO": 0.013,
+    "MK.AI": 0.006,
+    "MK.MEME": 0.005,
+    "MK.SCREEN": 0.005,
+    "MK.CG": 0.005,
+    "MK.OTHER": 0.002,
+    "MK.SELF": 0.001,
+    "MK.ILLUSTRATION": 0.001,
+    "MK.SOCIAL": 0.0
+   },
+   "match": {
+    "MT.SCENE": 0.407,
+    "MT.EXACT": 0.294,
+    "MT.METAPHOR": 0.124,
+    "MT.INSTANCE": 0.121,
+    "MT.NONE": 0.05,
+    "MT.MOOD": 0.005
+   },
+   "overlay_make": {
+    "MK.MOTION": 0.775,
+    "MK.CHART": 0.065,
+    "MK.SELF": 0.05,
+    "MK.STOCK": 0.025,
+    "MK.WEB": 0.019,
+    "MK.OFFICIAL": 0.017,
+    "MK.OTHER": 0.013,
+    "MK.MEME": 0.01,
+    "MK.SCREEN": 0.009,
+    "MK.ILLUSTRATION": 0.007,
+    "MK.FILM": 0.003,
+    "MK.NEWS_PHOTO": 0.002,
+    "MK.SOCIAL": 0.001,
+    "MK.NEWS_VIDEO": 0.001,
+    "MK.AI": 0.001
+   },
+   "overlay_match": {
+    "MT.EXACT": 0.695,
+    "MT.SCENE": 0.089,
+    "MT.INSTANCE": 0.087,
+    "MT.METAPHOR": 0.078,
+    "MT.NONE": 0.042,
+    "MT.MOOD": 0.008
+   },
+   "text_role": {
+    "TX.ADD": 0.435,
+    "TX.ECHO": 0.342,
+    "TX.NATIVE": 0.247,
+    "TX.NONE": 0.21,
+    "TX.CREDIT": 0.113
+   },
+   "post": {
+    "PP.NONE": 0.475,
+    "PP.ANNOTATE": 0.211,
+    "PP.SPLIT": 0.198,
+    "PP.CARD": 0.12,
+    "PP.HIGHLIGHT": 0.067,
+    "PP.GROW": 0.027,
+    "PP.TILT": 0.027,
+    "PP.KENBURNS": 0.023,
+    "PP.COLLAGE": 0.021,
+    "PP.GRADE": 0.017,
+    "PP.CUTOUT": 0.014,
+    "PP.ZOOM_DETAIL": 0.01,
+    "PP.MASK": 0.008
+   },
+   "producible": {
+    "PR.FIND": 0.696,
+    "PR.CODE": 0.281,
+    "PR.GEN": 0.015,
+    "PR.SHOOT": 0.007
+   },
+   "found_exact": 0.22,
+   "span_chars_median": 7.0
+  }
+ },
+ "hetongxue": {
+  "name": "何同学",
+  "videos": 10,
+  "minutes": 158,
+  "rhythm": {
+   "events_per_min": 24.17,
+   "cuts_per_min": 19.8,
+   "overlays_per_min": 2.37,
+   "interval_median_s": 1.79,
+   "interval_p25_s": 1.1,
+   "gaps_under_0_67s": 0.1
+  },
+  "timing": {
+   "lead_pause_ms": {
+    "p25": 57,
+    "median": 123,
+    "p75": 202,
+    "n": 641
+   },
+   "lead_speech_ms": {
+    "p25": -198,
+    "median": -19,
+    "p75": 303,
+    "n": 1680
+   },
+   "lead_ms_p25": 40,
+   "lead_ms_median": 150,
+   "lead_ms_p75": 380,
+   "anchored_share": 0.85,
+   "cuts_in_pause": 0.53,
+   "overlays_in_pause": 0.14,
+   "speech_silence_share": 0.19,
+   "anchor_position": {
+    "句首": [
+     0.02,
+     0.01
+    ],
+    "分句首": [
+     0.52,
+     0.33
+    ],
+    "句中": [
+     0.47,
+     0.66
+    ]
+   },
+   "anchor_word_class": {
+    "普通名词": [
+     0.28,
+     0.2
+    ],
+    "动词": [
+     0.16,
+     0.21
+    ],
+    "代词": [
+     0.09,
+     0.07
+    ],
+    "连词": [
+     0.08,
+     0.05
+    ],
+    "英文 / 型号": [
+     0.07,
+     0.04
+    ],
+    "数词": [
+     0.07,
+     0.07
+    ],
+    "其他": [
+     0.06,
+     0.16
+    ],
+    "副词": [
+     0.04,
+     0.08
+    ],
+    "形容词": [
+     0.03,
+     0.04
+    ],
+    "介词": [
+     0.03,
+     0.04
+    ],
+    "人名": [
+     0.03,
+     0.01
+    ],
+    "动名词": [
+     0.02,
+     0.02
+    ],
+    "时间词": [
+     0.02,
+     0.01
+    ],
+    "地名": [
+     0.01,
+     0.0
+    ],
+    "其他专名": [
+     0.01,
+     0.0
+    ],
+    "机构名": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "holds": {
+   "overlay_hold_median_s": 3.19,
+   "overlay_hold_ge_1s": 0.93,
+   "settle_before_cut_ge_0_5s": 0.98
+  },
+  "style": {
+   "transition_share": 0.13,
+   "energy": {
+    "low": 0.8,
+    "mid": 0.16,
+    "high": 0.04
+   },
+   "impact_per_min": 0.68,
+   "layout_changes_per_min": 5.16
+  },
+  "host": {
+   "pip_during_footage": 0.0,
+   "absences_per_min": 2.5,
+   "absence_median_s": 11.83,
+   "opening_with_host": 0.4,
+   "first_cutaway_median_s": 4.64
+  },
+  "sentences": {
+   "all_edited": 0.79,
+   "main_edited": 0.84,
+   "sub_edited": 0.56
+  },
+  "assets": {
+   "shots_per_min": 17.44,
+   "shot_median_s": 2.0,
+   "runtime_share": 0.85,
+   "overlays_per_min": 2.65,
+   "make": {
+    "MK.STOCK": 0.314,
+    "MK.OFFICIAL": 0.216,
+    "MK.SELF": 0.151,
+    "MK.MOTION": 0.076,
+    "MK.STUDIO": 0.052,
+    "MK.CG": 0.048,
+    "MK.TEST": 0.038,
+    "MK.WEB": 0.033,
+    "MK.NEWS_VIDEO": 0.016,
+    "MK.FILM": 0.015,
+    "MK.SCREEN": 0.015,
+    "MK.CHART": 0.009,
+    "MK.OTHER": 0.007,
+    "MK.NEWS_PHOTO": 0.006,
+    "MK.SOCIAL": 0.003,
+    "MK.AI": 0.002,
+    "MK.ILLUSTRATION": 0.001
+   },
+   "match": {
+    "MT.EXACT": 0.362,
+    "MT.INSTANCE": 0.24,
+    "MT.SCENE": 0.222,
+    "MT.NONE": 0.106,
+    "MT.METAPHOR": 0.065,
+    "MT.MOOD": 0.004
+   },
+   "overlay_make": {
+    "MK.MOTION": 0.611,
+    "MK.CHART": 0.112,
+    "MK.OFFICIAL": 0.081,
+    "MK.WEB": 0.057,
+    "MK.SELF": 0.031,
+    "MK.CG": 0.024,
+    "MK.STOCK": 0.024,
+    "MK.SOCIAL": 0.019,
+    "MK.SCREEN": 0.01,
+    "MK.TEST": 0.01,
+    "MK.OTHER": 0.01,
+    "MK.STUDIO": 0.005,
+    "MK.FILM": 0.005,
+    "MK.NEWS_VIDEO": 0.002
+   },
+   "overlay_match": {
+    "MT.EXACT": 0.637,
+    "MT.INSTANCE": 0.153,
+    "MT.METAPHOR": 0.091,
+    "MT.SCENE": 0.079,
+    "MT.NONE": 0.041
+   },
+   "text_role": {
+    "TX.NATIVE": 0.381,
+    "TX.NONE": 0.349,
+    "TX.ADD": 0.183,
+    "TX.ECHO": 0.168,
+    "TX.CREDIT": 0.168
+   },
+   "post": {
+    "PP.NONE": 0.745,
+    "PP.ANNOTATE": 0.116,
+    "PP.HIGHLIGHT": 0.052,
+    "PP.GROW": 0.036,
+    "PP.KENBURNS": 0.034,
+    "PP.SPLIT": 0.029,
+    "PP.ZOOM_DETAIL": 0.027,
+    "PP.CARD": 0.023,
+    "PP.COLLAGE": 0.017,
+    "PP.CUTOUT": 0.006,
+    "PP.TILT": 0.006,
+    "PP.MASK": 0.005,
+    "PP.GRADE": 0.005,
+    "PP.SPEED": 0.003
+   },
+   "producible": {
+    "PR.FIND": 0.563,
+    "PR.SHOOT": 0.235,
+    "PR.CODE": 0.174,
+    "PR.GEN": 0.028
+   },
+   "found_exact": 0.35,
+   "span_chars_median": 7.0
+  }
+ },
+ "mediastorm": {
+  "name": "影视飓风",
+  "videos": 10,
+  "minutes": 171,
+  "rhythm": {
+   "events_per_min": 17.67,
+   "cuts_per_min": 16.09,
+   "overlays_per_min": 0.61,
+   "interval_median_s": 2.65,
+   "interval_p25_s": 1.59,
+   "gaps_under_0_67s": 0.05
+  },
+  "timing": {
+   "lead_pause_ms": {
+    "p25": -21,
+    "median": 128,
+    "p75": 280,
+    "n": 274
+   },
+   "lead_speech_ms": {
+    "p25": -226,
+    "median": -18,
+    "p75": 229,
+    "n": 1464
+   },
+   "lead_ms_p25": 0,
+   "lead_ms_median": 130,
+   "lead_ms_p75": 360,
+   "anchored_share": 0.72,
+   "cuts_in_pause": 0.31,
+   "overlays_in_pause": 0.14,
+   "speech_silence_share": 0.17,
+   "anchor_position": {
+    "句首": [
+     0.05,
+     0.01
+    ],
+    "分句首": [
+     0.42,
+     0.29
+    ],
+    "句中": [
+     0.53,
+     0.69
+    ]
+   },
+   "anchor_word_class": {
+    "普通名词": [
+     0.23,
+     0.15
+    ],
+    "动词": [
+     0.18,
+     0.22
+    ],
+    "代词": [
+     0.15,
+     0.15
+    ],
+    "连词": [
+     0.09,
+     0.05
+    ],
+    "其他": [
+     0.07,
+     0.15
+    ],
+    "副词": [
+     0.06,
+     0.09
+    ],
+    "英文 / 型号": [
+     0.06,
+     0.03
+    ],
+    "数词": [
+     0.04,
+     0.05
+    ],
+    "形容词": [
+     0.03,
+     0.04
+    ],
+    "介词": [
+     0.02,
+     0.03
+    ],
+    "时间词": [
+     0.02,
+     0.01
+    ],
+    "动名词": [
+     0.02,
+     0.01
+    ],
+    "人名": [
+     0.01,
+     0.01
+    ],
+    "地名": [
+     0.01,
+     0.0
+    ],
+    "其他专名": [
+     0.01,
+     0.0
+    ],
+    "机构名": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "holds": {
+   "overlay_hold_median_s": 3.4,
+   "overlay_hold_ge_1s": 0.92,
+   "settle_before_cut_ge_0_5s": 0.98
+  },
+  "style": {
+   "transition_share": 0.06,
+   "energy": {
+    "low": 0.9,
+    "mid": 0.07,
+    "high": 0.03
+   },
+   "impact_per_min": 0.3,
+   "layout_changes_per_min": 3.11
+  },
+  "host": {
+   "pip_during_footage": 0.0,
+   "absences_per_min": 2.41,
+   "absence_median_s": 9.41,
+   "opening_with_host": 0.9,
+   "first_cutaway_median_s": 3.32
+  },
+  "sentences": {
+   "all_edited": 0.68,
+   "main_edited": 0.75,
+   "sub_edited": 0.4
+  },
+  "assets": {
+   "shots_per_min": 12.77,
+   "shot_median_s": 2.78,
+   "runtime_share": 0.73,
+   "overlays_per_min": 0.76,
+   "make": {
+    "MK.STOCK": 0.453,
+    "MK.SELF": 0.18,
+    "MK.FILM": 0.103,
+    "MK.OFFICIAL": 0.089,
+    "MK.AI": 0.038,
+    "MK.STUDIO": 0.034,
+    "MK.TEST": 0.03,
+    "MK.CG": 0.027,
+    "MK.MOTION": 0.02,
+    "MK.SCREEN": 0.007,
+    "MK.NEWS_VIDEO": 0.007,
+    "MK.OTHER": 0.004,
+    "MK.WEB": 0.004,
+    "MK.CHART": 0.002,
+    "MK.NEWS_PHOTO": 0.001,
+    "MK.ILLUSTRATION": 0.0
+   },
+   "match": {
+    "MT.SCENE": 0.391,
+    "MT.EXACT": 0.207,
+    "MT.INSTANCE": 0.187,
+    "MT.NONE": 0.157,
+    "MT.METAPHOR": 0.044,
+    "MT.MOOD": 0.014
+   },
+   "overlay_make": {
+    "MK.MOTION": 0.55,
+    "MK.CHART": 0.122,
+    "MK.FILM": 0.061,
+    "MK.SELF": 0.046,
+    "MK.AI": 0.038,
+    "MK.CG": 0.031,
+    "MK.STOCK": 0.031,
+    "MK.WEB": 0.031,
+    "MK.OFFICIAL": 0.031,
+    "MK.OTHER": 0.015,
+    "MK.SOCIAL": 0.015,
+    "MK.STUDIO": 0.008,
+    "MK.TEST": 0.008,
+    "MK.NEWS_VIDEO": 0.008,
+    "MK.SCREEN": 0.008
+   },
+   "overlay_match": {
+    "MT.EXACT": 0.588,
+    "MT.NONE": 0.145,
+    "MT.METAPHOR": 0.122,
+    "MT.INSTANCE": 0.092,
+    "MT.SCENE": 0.053
+   },
+   "text_role": {
+    "TX.NONE": 0.538,
+    "TX.NATIVE": 0.259,
+    "TX.ADD": 0.115,
+    "TX.CREDIT": 0.1,
+    "TX.ECHO": 0.079
+   },
+   "post": {
+    "PP.NONE": 0.83,
+    "PP.ANNOTATE": 0.063,
+    "PP.CARD": 0.06,
+    "PP.SPLIT": 0.025,
+    "PP.HIGHLIGHT": 0.016,
+    "PP.ZOOM_DETAIL": 0.011,
+    "PP.COLLAGE": 0.009,
+    "PP.KENBURNS": 0.009,
+    "PP.CUTOUT": 0.007,
+    "PP.GROW": 0.007,
+    "PP.GRADE": 0.005,
+    "PP.SPEED": 0.002,
+    "PP.MASK": 0.001,
+    "PP.TILT": 0.0
+   },
+   "producible": {
+    "PR.FIND": 0.629,
+    "PR.SHOOT": 0.255,
+    "PR.GEN": 0.059,
+    "PR.CODE": 0.056
+   },
+   "found_exact": 0.16,
+   "span_chars_median": 7.0
+  }
+ },
+ "kelip": {
+  "name": "可lip（小Lin说的节奏 + 头像小圆窗为主）",
+  "videos": 10,
+  "minutes": 284,
+  "rhythm": {
+   "events_per_min": 27.54,
+   "cuts_per_min": 22.41,
+   "overlays_per_min": 3.01,
+   "interval_median_s": 1.53,
+   "interval_p25_s": 0.93,
+   "gaps_under_0_67s": 0.13
+  },
+  "timing": {
+   "lead_pause_ms": {
+    "p25": 60,
+    "median": 117,
+    "p75": 466,
+    "n": 972
+   },
+   "lead_speech_ms": {
+    "p25": -123,
+    "median": 37,
+    "p75": 237,
+    "n": 5523
+   },
+   "lead_ms_p25": 0,
+   "lead_ms_median": 120,
+   "lead_ms_p75": 330,
+   "anchored_share": 0.91,
+   "cuts_in_pause": 0.34,
+   "overlays_in_pause": 0.13,
+   "speech_silence_share": 0.1,
+   "anchor_position": {
+    "句首": [
+     0.11,
+     0.02
+    ],
+    "分句首": [
+     0.43,
+     0.34
+    ],
+    "句中": [
+     0.46,
+     0.64
+    ]
+   },
+   "anchor_word_class": {
+    "普通名词": [
+     0.21,
+     0.17
+    ],
+    "动词": [
+     0.14,
+     0.19
+    ],
+    "代词": [
+     0.1,
+     0.1
+    ],
+    "地名": [
+     0.1,
+     0.03
+    ],
+    "其他": [
+     0.09,
+     0.17
+    ],
+    "连词": [
+     0.08,
+     0.04
+    ],
+    "数词": [
+     0.06,
+     0.07
+    ],
+    "副词": [
+     0.06,
+     0.1
+    ],
+    "形容词": [
+     0.03,
+     0.04
+    ],
+    "人名": [
+     0.03,
+     0.01
+    ],
+    "动名词": [
+     0.02,
+     0.02
+    ],
+    "介词": [
+     0.02,
+     0.03
+    ],
+    "时间词": [
+     0.02,
+     0.01
+    ],
+    "英文 / 型号": [
+     0.02,
+     0.01
+    ],
+    "机构名": [
+     0.01,
+     0.0
+    ],
+    "其他专名": [
+     0.01,
+     0.0
+    ]
+   }
+  },
+  "holds": {
+   "overlay_hold_median_s": 3.07,
+   "overlay_hold_ge_1s": 0.91,
+   "settle_before_cut_ge_0_5s": 0.97
+  },
+  "style": {
+   "transition_share": 0.05,
+   "energy": {
+    "low": 0.87,
+    "mid": 0.1,
+    "high": 0.04
+   },
+   "impact_per_min": 0.79,
+   "layout_changes_per_min": 6.01
+  },
+  "host": {
+   "pip_during_footage": null,
+   "absences_per_min": 4.09,
+   "absence_median_s": null,
+   "opening_with_host": 0.8,
+   "first_cutaway_median_s": 5.08
+  },
+  "sentences": {
+   "all_edited": 0.77,
+   "main_edited": 0.84,
+   "sub_edited": 0.57
+  },
+  "assets": {
+   "shots_per_min": 18.02,
+   "shot_median_s": 1.47,
+   "runtime_share": null,
+   "overlays_per_min": 3.47,
+   "make": {
+    "MK.STOCK": 0.586,
+    "MK.MOTION": 0.198,
+    "MK.NEWS_VIDEO": 0.054,
+    "MK.OFFICIAL": 0.042,
+    "MK.CHART": 0.037,
+    "MK.WEB": 0.025,
+    "MK.FILM": 0.019,
+    "MK.NEWS_PHOTO": 0.013,
+    "MK.AI": 0.006,
+    "MK.MEME": 0.005,
+    "MK.SCREEN": 0.005,
+    "MK.CG": 0.005,
+    "MK.OTHER": 0.002,
+    "MK.SELF": 0.001,
+    "MK.ILLUSTRATION": 0.001,
+    "MK.SOCIAL": 0.0
+   },
+   "match": {
+    "MT.SCENE": 0.407,
+    "MT.EXACT": 0.294,
+    "MT.METAPHOR": 0.124,
+    "MT.INSTANCE": 0.121,
+    "MT.NONE": 0.05,
+    "MT.MOOD": 0.005
+   },
+   "overlay_make": {
+    "MK.MOTION": 0.775,
+    "MK.CHART": 0.065,
+    "MK.SELF": 0.05,
+    "MK.STOCK": 0.025,
+    "MK.WEB": 0.019,
+    "MK.OFFICIAL": 0.017,
+    "MK.OTHER": 0.013,
+    "MK.MEME": 0.01,
+    "MK.SCREEN": 0.009,
+    "MK.ILLUSTRATION": 0.007,
+    "MK.FILM": 0.003,
+    "MK.NEWS_PHOTO": 0.002,
+    "MK.SOCIAL": 0.001,
+    "MK.NEWS_VIDEO": 0.001,
+    "MK.AI": 0.001
+   },
+   "overlay_match": {
+    "MT.EXACT": 0.695,
+    "MT.SCENE": 0.089,
+    "MT.INSTANCE": 0.087,
+    "MT.METAPHOR": 0.078,
+    "MT.NONE": 0.042,
+    "MT.MOOD": 0.008
+   },
+   "text_role": {
+    "TX.ADD": 0.435,
+    "TX.ECHO": 0.342,
+    "TX.NATIVE": 0.247,
+    "TX.NONE": 0.21,
+    "TX.CREDIT": 0.113
+   },
+   "post": {
+    "PP.NONE": 0.475,
+    "PP.ANNOTATE": 0.211,
+    "PP.SPLIT": 0.198,
+    "PP.CARD": 0.12,
+    "PP.HIGHLIGHT": 0.067,
+    "PP.GROW": 0.027,
+    "PP.TILT": 0.027,
+    "PP.KENBURNS": 0.023,
+    "PP.COLLAGE": 0.021,
+    "PP.GRADE": 0.017,
+    "PP.CUTOUT": 0.014,
+    "PP.ZOOM_DETAIL": 0.01,
+    "PP.MASK": 0.008
+   },
+   "producible": {
+    "PR.FIND": 0.696,
+    "PR.CODE": 0.281,
+    "PR.GEN": 0.015,
+    "PR.SHOOT": 0.007
+   },
+   "found_exact": 0.22,
+   "span_chars_median": 7.0
+  },
+  "based_on": "xiaolin",
+  "own_rules": {
+   "pip_during_footage": "可lip 的规矩：头像小圆窗为主，放素材时基本一直留着，这项不比",
+   "absence_median_s": "小窗一直开着，主讲人几乎不离开画面，这项不比",
+   "runtime_share": "内容动画占主画面、头像在小窗里，素材占片长会很高，这项不比",
+   "interval_median_s": "内容动画一个画面要 2–3 秒才看得清，比小Lin说慢一些是正常的，范围放宽",
+   "shot_median_s": "示意动画、带字的图要读，镜头比小Lin说的空镜长是正常的，范围放宽"
+  },
+  "bands": {
+   "interval_median_s": [
+    0.6,
+    1.9
+   ],
+   "shot_median_s": [
+    0.6,
+    2.2
+   ]
+  }
+ }
+}
