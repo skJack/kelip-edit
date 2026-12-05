@@ -1,5 +1,7 @@
 # kelip-edit · 教 AI 学会剪辑：什么时候剪、剪成什么
 
+**简体中文** | [English](README.en.md)
+
 一个给 Claude Code（也能给 Codex 用）的口播剪辑 skill。
 
 Remotion、HyperFrames 这类框架让 AI 写代码就能做动画、图表、字卡，画面本身已经不难了。难的是 AI 不知道**什么时候该剪**、**该剪成什么**：什么规则都不给，它会每句话都切一刀，每分钟三四十刀，剪出来像一页一页翻的 PPT。
